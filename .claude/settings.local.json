@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash([ -f \"$n.mjs\" ])",
+      "Bash(echo \"=== EXIT: $? ===\")",
+      "Bash(curl -s -o NUL -w \"HTTP %{http_code}\\\\n\" http://localhost:3000/admin/painel)",
+      "Bash(curl -s http://localhost:3000/admin/painel)",
+      "Bash(curl -s -o NUL -w \"HTTP %{http_code}\\\\n\" http://localhost:3000/app/signin)",
+      "Bash(curl -s http://localhost:3000/app/signin)",
+      "Bash(echo \"exit: $?\")"
+    ]
+  }
+}
